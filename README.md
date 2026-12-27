@@ -6,7 +6,7 @@
 
 ## Running Hats yourself
 
-The hosted Hats apps shut down on January 31, 2027. Hats, trees and councils are onchain and do not depend on the apps. To keep using the interfaces, run them from these repositories:
+The hosted Hats apps shut down on January 31, 2027. Hats, trees and the Safes behind councils are onchain and do not depend on the apps. To keep using the interfaces, run them from these repositories:
 
 | Repository | What it does | Anchor | Councils |
 | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ To connect them:
 
 1. Run `hats-api`. Its `mesh.config.ts` names the subgraph deployments it reads. If one is unavailable, deploy that subgraph yourself and replace its endpoint there.
 2. Set `NEXT_PUBLIC_MESH_API` in `.env.local` to the URL of your `hats-api`, without `/graphql`.
-3. For Councils, run `councils-api` and set `NEXT_PUBLIC_COUNCILS_GRAPHQL_ENDPOINT` to its GraphQL URL, including `/graphql`. Use the same Privy app for `councils-api` and the Councils app.
+3. For Councils, run `councils-api` with a Postgres database and the variables its `.env.example` names, and set `NEXT_PUBLIC_COUNCILS_GRAPHQL_ENDPOINT` to its GraphQL URL, including `/graphql`. Use the same Privy app for `councils-api` and the Councils app.
 4. Follow the rest of this README to install, configure and start the app.
 
 Offchain data stored by the hosted `councils-api` is not part of the repository, so a new instance starts with an empty database. The Councils notification email service is not published.
