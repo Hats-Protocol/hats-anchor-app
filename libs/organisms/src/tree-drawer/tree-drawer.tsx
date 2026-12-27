@@ -23,7 +23,7 @@ const TreeDrawer = () => {
     >
       <TopMenu />
 
-      <ScrollArea className='h-[calc(100vh-125px)]'>
+      <ScrollArea className='h-[calc(100vh-125px-var(--banner-height,0px))]'>
         <MainContent isExpanded={isExpanded} />
       </ScrollArea>
 
