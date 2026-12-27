@@ -527,7 +527,7 @@ function OrgChartComponent() {
       <div style={{ height: '100%', overflow: 'hidden' }} ref={d3Container} id='d3Container' />
 
       {/* Not totally sure why so much bottom needed here */}
-      <div className='absolute bottom-[160px] left-5 flex gap-2'>
+      <div className='absolute bottom-[calc(160px+var(--banner-height,0px))] left-5 flex gap-2'>
         <Button
           variant='outline'
           className={cn('bg-white/80', editMode && 'bg-[#C4F1F9]')}

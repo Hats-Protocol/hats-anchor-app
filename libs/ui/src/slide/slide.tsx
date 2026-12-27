@@ -30,7 +30,13 @@ const Slide = ({
       shouldScaleBackground={false}
       {...props}
     >
-      <DrawerContent className={cn('bg-background w-2/3 shadow-lg', className)} hideOverlay={!overlay}>
+      <DrawerContent
+        className={cn(
+          'bg-background top-[var(--banner-height,0px)] h-[calc(100%-var(--banner-height,0px))] w-2/3 shadow-lg',
+          className,
+        )}
+        hideOverlay={!overlay}
+      >
         <VisuallyHidden asChild>
           <DrawerTitle>{title}</DrawerTitle>
         </VisuallyHidden>

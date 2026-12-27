@@ -109,7 +109,7 @@ const TreePageMobile = ({ exists = true }: { exists: boolean }) => {
         {(size(sortedTree) > 1 || !sortedTree) && <VerticalDividers count={maxDepth + 2} />}
 
         <ScrollArea>
-          <div className='flex h-[calc(100vh-130px)] w-full max-w-full flex-col items-end gap-2 px-2 pb-2 pt-2'>
+          <div className='flex h-[calc(100vh-130px-var(--banner-height,0px))] w-full max-w-full flex-col items-end gap-2 px-2 pb-2 pt-2'>
             {map(sortedTree.slice(1), (hat: HatWithDepth) => (
               <MobileHatCard hat={hat} maxDepth={maxDepth} key={hat.id} />
             ))}

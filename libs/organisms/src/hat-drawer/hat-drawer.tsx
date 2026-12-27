@@ -45,7 +45,7 @@ const HatDrawerContent = ({ returnToList }: SelectedHatDrawerProps) => {
     return (
       <div className='relative pt-[55px]'>
         <TopMenu returnToList={returnToList} />
-        <ScrollArea className='h-screen'>
+        <ScrollArea className='h-[calc(100vh-var(--banner-height,0px))]'>
           <MainContent showBottomMenu={showBottomMenu} setShowBottomMenu={setShowBottomMenu} />
         </ScrollArea>
         <BottomMenu show={showBottomMenu} />
@@ -80,7 +80,7 @@ const HatDrawerContent = ({ returnToList }: SelectedHatDrawerProps) => {
         ) : (
           <HatFormContextProvider>
             <TopMenu returnToList={returnToList} />
-            <ScrollArea className='h-[calc(100vh-145px)]'>
+            <ScrollArea className='h-[calc(100vh-145px-var(--banner-height,0px))]'>
               <EditMode />
             </ScrollArea>
             <BottomMenu />

@@ -1,5 +1,5 @@
 import { MetadataConfig } from '@hatsprotocol/config';
-import { CommandPalette, Navbar, TxHistoryModal } from 'molecules';
+import { CommandPalette, Navbar, SunsetBanner, TxHistoryModal } from 'molecules';
 import { Metadata } from 'next';
 // import Script from 'next/script';
 import { ReactNode } from 'react';
@@ -21,6 +21,8 @@ const RootLayout = ({ children }: RootLayoutProps) => (
     </head>
 
     <body className='font-light'>
+      <SunsetBanner />
+
       <div className='relative'>
         <Providers>
           <Navbar />

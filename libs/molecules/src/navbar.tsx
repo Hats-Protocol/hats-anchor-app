@@ -6,7 +6,7 @@ import { NavLinks } from './nav-links';
 import { ReturnToTreeList } from './return-to-tree-list';
 
 const Navbar = () => (
-  <div className='border-b-1 fixed z-[9] flex h-[58px] w-full justify-between border-gray-500 bg-white px-4 shadow-md md:h-[75px] md:px-6'>
+  <div className='border-b-1 fixed top-[var(--banner-height,0px)] z-[9] flex h-[58px] w-full justify-between border-gray-500 bg-white px-4 shadow-md md:h-[75px] md:px-6'>
     <div className='flex items-center gap-2 md:gap-6'>
       <div className='my-2 w-16'>
         <Link href='/'>
